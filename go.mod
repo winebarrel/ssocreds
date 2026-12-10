@@ -6,14 +6,14 @@ toolchain go1.27.5
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
-	github.com/aws/aws-sdk-go-v2/config v1.33.29
+	github.com/aws/aws-sdk-go-v2/config v1.33.30
 	github.com/aws/aws-sdk-go-v2/service/sso v1.40.0
-	github.com/aws/aws-sdk-go-v2/service/sts v1.56.0
+	github.com/aws/aws-sdk-go-v2/service/sts v1.56.1
 	github.com/bigkevmcd/go-configparser v0.0.0-20260823144315-8f2e819df55d
 )
 
 require (
-	github.com/aws/aws-sdk-go-v2/credentials v1.21.10 // indirect
+	github.com/aws/aws-sdk-go-v2/credentials v1.21.11 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.13 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.16 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16 // indirect
